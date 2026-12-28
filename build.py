@@ -99,7 +99,7 @@ def page(path, title, desc, body, *, current="", og_image="/img/og-home.jpg", li
 {preview}
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Portuphy Estates home"><img src="/img/logo-light.png" alt="Portuphy Estates" width="123" height="46"></a>
+    <a class="brand" href="/" aria-label="Portuphy Estates home"><img src="/img/logo-light.png" alt="Portuphy Estates" width="155" height="58"></a>
     <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">{nav_html}<a class="btn btn-copper" href="/contact/#enquire" data-open-leads data-listing="{e(listing)}">Get price lists</a></nav>
   </div>
@@ -286,7 +286,7 @@ def build():
     # ---------- Listing pages ----------
     for x in L:
         name = x["name"]
-        facts = [("Price", price_text(x)), ("Bedrooms", beds_text(x)), ("Type", x["type"]), ("Location", x.get("area_note") or where(x))]
+        facts = [("Bedrooms", beds_text(x)), ("Type", x["type"]), ("Location", x.get("area_note") or where(x))]
         for k, v in x["facts"]:
             if k not in ("Unit types",):
                 facts.append((k, v))
