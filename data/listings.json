@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "anabas", "name": "Anabas", "area": "North Dzorwulu", "type": "Apartments",
+    "price_from": 95000, "price_to": null, "bed_min": 2, "bed_max": 2,
+    "brochure": "ANABS-Brochure-2.pdf",
+    "summary": "A 26-floor tower in North Dzorwulu with 144 homes and 90 parking spaces.",
+    "description": "Located in North Dzorwulu, this development spans 0.4 acres with a project size of 22,630 sqm. The 26-floor structure includes 144 dwelling units and 90 parking spaces.",
+    "facts": [["Land", "0.4 acres"], ["Project size", "22,630 sqm"], ["Floors", "26"], ["Homes", "144"], ["Parking", "90 spaces"]],
+    "gallery": []
+  },
+  {
+    "slug": "agora", "name": "Agora", "area": null, "type": "Apartments",
+    "price_from": 117000, "price_to": null, "bed_min": 3, "bed_max": 3,
+    "brochure": "AGORA-BROCHURE.pdf",
+    "summary": "Modern living where home, business and culture meet.",
+    "description": "Experience unparalleled convenience where modern living, business ventures, and cultural experiences converge, creating a timeless spirit of connection and endless possibilities.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "belmonte", "name": "Belmonte", "area": "East Legon", "type": "Apartments",
+    "price_from": 107116, "price_to": null, "bed_min": 0, "bed_max": 2,
+    "brochure": "BELMONTE---BROCHURE.pdf",
+    "summary": "Executive studios, one and two-bedroom apartments in prime East Legon.",
+    "description": "Belmonte promises an unforgettable living experience in prime East Legon. With a masterplan comprising executive studios, one-bedroom, and two-bedroom apartments, it welcomes you to a world of sophistication with impeccable design, flawless finishes, and easy access to the city's prominent landmarks.",
+    "facts": [["Unit types", "Studio, 1 and 2 bed"]], "gallery": []
+  },
+  {
+    "slug": "sylvana-tower", "name": "Sylvana Tower", "area": null, "area_note": "Diplomatic enclave, 10 minutes from the airport", "type": "Apartments",
+    "price_from": 98000, "price_to": null, "bed_min": 0, "bed_max": 2,
+    "brochure": "Sylvana-Tower-Brochure.pdf",
+    "summary": "Studio to 2-bedroom homes with a sky bar, pool and gym, 10 minutes from the airport.",
+    "description": "Sylvana Tower offers luxury studio, 1, and 2-bedroom units in a well-connected diplomatic enclave of Accra, just a 10-minute drive from the airport. Experience B+G+9 storeys of privileged living with world-class amenities including a sky-bar, swimming pool, and state-of-the-art gymnasium.",
+    "facts": [["Unit types", "Studio, 1 and 2 bed"], ["Storeys", "B+G+9"], ["Amenities", "Sky bar, pool, gym"], ["Airport", "10-minute drive"]],
+    "gallery": []
+  },
+  {
+    "slug": "deiterra", "name": "Deiterra", "area": "Airport West", "type": "Apartments",
+    "price_from": 200000, "price_to": 500000, "bed_min": 3, "bed_max": 3,
+    "brochure": "DEITERRA-BROCHURE_compressed.pdf",
+    "summary": "A calm, secure residence in Airport West, built for those who have arrived.",
+    "description": "Built for those who have arrived, Deiterra offers a calm and serene environment in Airport West. It is a rare residential asset that reflects what you have built, offering superior security, systems, and management for an exceptional interior experience and timeless architecture.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "le-ciel", "name": "Le Ciel", "area": "Labone", "type": "Apartments",
+    "price_from": 131764, "price_to": null, "bed_min": 0, "bed_max": 3,
+    "brochure": "LE-CIEL-BROCHURE---MAY-2024.pdf",
+    "summary": "Premium studio to 3-bedroom apartments in Labone.",
+    "description": "Le Ciel brings a new horizon to Labone, offering premium studio, 1, 2, and 3-bedroom apartments. This sophisticated development is meticulously designed for modern living in one of Accra's most sought-after neighbourhoods.",
+    "facts": [["Unit types", "Studio, 1, 2 and 3 bed"]], "gallery": []
+  },
+  {
+    "slug": "puna", "name": "Puna", "area": "Airport West", "type": "Apartments",
+    "price_from": 90000, "price_to": null, "bed_min": 2, "bed_max": 2,
+    "brochure": "PUNA_Airport_West_Catalogue_2026-P.pdf",
+    "summary": "An exclusive residential tower in the Airport West enclave.",
+    "description": "Puna Airport West is an exclusive residential development offering a premium lifestyle. Designed with meticulous attention to detail, it provides an exceptional and tranquil living experience in the highly coveted Airport West enclave.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "villanova", "name": "Villanova", "area": null, "type": "Houses",
+    "price_from": 745000, "price_to": null, "bed_min": 4, "bed_max": 4,
+    "brochure": "VILLANOVA-BROCHURE.pdf",
+    "summary": "Spanish-inspired homes in a gated residential compound in central Accra.",
+    "description": "Inspired by the timeless beauty of Spanish architecture, Villanova blends classical style with modern comforts to create a sanctuary for community living. This high-quality residential compound in the heart of Accra is the epitome of elite living, where elegance meets tranquility.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "casa-properties", "name": "Casa Properties", "area": null, "type": "Apartments",
+    "price_from": 65800, "price_to": null, "bed_min": 4, "bed_max": 4,
+    "brochure": null,
+    "summary": "Refined, finished homes with premium interiors for families and investors.",
+    "description": "Casa Properties offers refined residential living in one of Accra's most desirable neighbourhoods. Featuring elegant interiors, premium finishes, and thoughtfully designed living spaces, this development delivers the perfect blend of comfort and sophistication for families and discerning investors.",
+    "facts": [], "gallery": ["casa-int-1", "casa-int-2", "casa-int-3"]
+  },
+  {
+    "slug": "city-vallanza", "name": "City Vallanza", "area": null, "type": "Houses",
+    "price_from": 1200000, "price_to": null, "bed_min": 5, "bed_max": 5,
+    "brochure": null,
+    "summary": "Contemporary city homes with open-plan layouts and strong rental potential.",
+    "description": "City Vallanza brings contemporary urban living to the heart of Accra. This modern development features sleek architectural lines, open-plan layouts, and premium amenities designed for young professionals and diaspora investors seeking a stylish city residence with strong rental potential.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "oasis-park", "name": "Oasis Park", "area": null, "type": "Apartments",
+    "price_from": 93000, "price_to": null, "bed_min": 2, "bed_max": 2,
+    "brochure": null,
+    "summary": "A gated enclave of apartments and townhouses with resort-style amenities.",
+    "description": "Oasis Park is a serene residential enclave offering spacious apartments and townhouses surrounded by lush landscaping. With resort-style amenities, secure gated access, and generous floor plans, it's the ideal retreat for families seeking tranquility without compromising on modern conveniences.",
+    "facts": [], "gallery": ["oasis-int-1", "oasis-int-2"]
+  },
+  {
+    "slug": "terrace-row-house", "name": "Terrace Row House", "area": null, "type": "Townhouses",
+    "price_from": 175000, "price_to": 340000, "bed_min": 3, "bed_max": 3,
+    "brochure": null,
+    "summary": "Modern townhouses with private terraces and dedicated parking.",
+    "description": "Terrace Row House delivers modern townhouse living with clean architectural lines and efficient use of space. Each unit features private terraces, dedicated parking, and a community-oriented layout perfect for young families and first-time buyers entering the Accra property market.",
+    "facts": [], "gallery": []
+  },
+  {
+    "slug": "the-cyress", "name": "The Cyress", "area": null, "type": "Houses",
+    "price_from": 280000, "price_to": 560000, "bed_min": 4, "bed_max": 4,
+    "brochure": null,
+    "summary": "Contemporary homes with expansive living areas and high-end finishes.",
+    "description": "The Cyress stands as a beacon of premium living in Accra, combining contemporary design with luxury finishes throughout. Expansive living areas, high-end kitchen fittings, and beautifully appointed bedrooms make this development a top choice for investors and homeowners who demand excellence.",
+    "facts": [], "gallery": ["cyress-int-1", "cyress-int-2"]
+  },
+  {
+    "slug": "tower-residence", "name": "Tower Residence", "area": null, "type": "Apartments",
+    "developer": "CPL Developers",
+    "price_from": 108900, "price_to": null, "bed_min": 2, "bed_max": 2,
+    "brochure": "THE-TOWER-BROCHURE..pdf",
+    "summary": "A landmark high-rise with panoramic city views and floor-to-ceiling windows.",
+    "description": "Tower Residence is a landmark high-rise development offering panoramic city views and world-class amenities. With expansive floor plans, floor-to-ceiling windows, and premium specifications throughout, this is one of Accra's most prestigious addresses for luxury living and high-yield investment.",
+    "facts": [["Developer", "CPL Developers"]], "gallery": ["tower-int-1", "tower-int-2"]
+  }
+]
