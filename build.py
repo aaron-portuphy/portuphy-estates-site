@@ -400,7 +400,6 @@ def build():
                           about, current="/about/", jsonld=[ORG]))
 
     # ---------- Partners ----------
-    partners = ["Devtraco Plus", "Goldsyn Group", "Equilibrium Partners", "Goldkey Properties", "Landmark Properties", "444 Developers", "VAAL Real Estate", "Nyame Dua Homes Limited", "Bijou Homes", "CPL Developers"]
     pbody = f"""
 <section class="page-head"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>Developer partners</nav>
@@ -408,13 +407,17 @@ def build():
   <p class="lead">We sell homes from established developers in Accra, so you can compare projects in one place.</p>
 </div></section>
 <section class="section"><div class="wrap">
-  <ul class="ask-list">{''.join(f'<li><strong>{e(p)}</strong></li>' for p in partners)}</ul>
+  <ul class="ask-list">
+    <li><strong>Established developers</strong>Projects from developers with a record of delivering in Accra.</li>
+    <li><strong>Checked before we list</strong>Location, track record and delivery timeline reviewed for every project.</li>
+    <li><strong>One point of contact</strong>Compare projects from several developers through one advisor.</li>
+  </ul>
   <p class="small" style="margin-top:22px">Are you a developer? <a href="/contact/">Talk to us</a> about listing your project with Portuphy Estates.</p>
 </div></section>
 {cta_band()}
 """
     write("/partners/", page("/partners/", "Developer partners | Portuphy Estates",
-                             "Portuphy Estates sells off-plan homes from established Accra developers including Devtraco Plus, Goldkey Properties, CPL Developers and more.", pbody))
+                             "Portuphy Estates sells off-plan homes from established Accra developers, checked for location, track record and delivery before we list them.", pbody))
 
     # ---------- Contact ----------
     listing_opts = "".join(f'<option>{e(x["name"])}</option>' for x in L)
